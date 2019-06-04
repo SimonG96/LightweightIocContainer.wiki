@@ -1,1 +1,3 @@
-Copyright(c) 2019 SimonG. All Rights Reserved.
+Still questions or problems?
+
+Create a new [Issue](https://github.com/SimonG96/LightweightIocContainer/issues/new).
