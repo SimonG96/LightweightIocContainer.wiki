@@ -1,1 +1,1 @@
-Welcome to the LightweightIocContainer wiki!
+Welcome to the Lightweight IOC Container wiki!
