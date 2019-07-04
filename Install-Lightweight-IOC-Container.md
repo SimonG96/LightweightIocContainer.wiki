@@ -1,3 +1,5 @@
-## NuGet `PackageManager`
+## NuGet
 
-## NuGet `.Net CLI`
+### PackageManager
+
+### .Net CLI
