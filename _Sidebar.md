@@ -1,3 +1,4 @@
+[[Home|Home]]
 - [[Install Lightweight IOC Container|Install-Lightweight-IOC-Container]]
   - [[NuGet|Install-Lightweight-IOC-Container#NuGet]]
     - [[PackageManager|Install-Lightweight-IOC-Container#PackageManager]]
