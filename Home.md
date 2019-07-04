@@ -1,5 +1,3 @@
-# Lightweight IOC Container
-
 Welcome to the Lightweight IOC Container wiki!
 
 ## Table of Contents
