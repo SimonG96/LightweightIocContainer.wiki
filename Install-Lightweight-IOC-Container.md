@@ -1,1 +1,3 @@
-# Install
+## NuGet `PackageManager`
+
+## NuGet `.Net CLI`
