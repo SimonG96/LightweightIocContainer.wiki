@@ -12,3 +12,5 @@ Welcome to the Lightweight IOC Container wiki!
   - [[Install IIocInstallers|Simple-Usage-of-Lightweight-IOC-Container#Install-IIocInstallers]]
   - [[Resolving instances|Simple-Usage-of-Lightweight-IOC-Container#Resolving-Instances]]
   - [[Disposing Container|Simple-Usage-of-Lightweight-IOC-Container#Disposing-Container]]
+- Detailed documentation
+  - [[Lifestyles|Lifestyles]]
