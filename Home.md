@@ -9,6 +9,6 @@ Welcome to the Lightweight IOC Container wiki!
   - [[Using source code|Install-Lightweight-IOC-Container#Using-source-code]]
 - [[Usage|Simple-Usage-of-Lightweight-IOC-Container]]
   - [[Instantiate container|Simple-Usage-of-Lightweight-IOC-Container#Instantiate-Container]]
-  - [[Install `IIocInstaller`s|Simple-Usage-of-Lightweight-IOC-Container#Install-IIocInstallers]]
+  - [[Install IIocInstallers|Simple-Usage-of-Lightweight-IOC-Container#Install-IIocInstallers]]
   - [[Resolving instances|Simple-Usage-of-Lightweight-IOC-Container#Resolving-Instances]]
   - [[Disposing Container|Simple-Usage-of-Lightweight-IOC-Container#Disposing-Container]]
