@@ -8,7 +8,7 @@ The easiest way to instantiate the `IocContainer` is to create an instance of it
 IocContainer container = new IocContainer();
 ```
 
-## Install `IIocInstaller`s
+## Register types with the container
 
 To be able to resolve instances from the `IocContainer`, you need to register them first.  
 There are multiple ways to accomplish this and the best solution depends on the complexity of your project.
