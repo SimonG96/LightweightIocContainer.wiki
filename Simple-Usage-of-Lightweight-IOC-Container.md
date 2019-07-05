@@ -24,7 +24,7 @@ To make this even easier there is a [`RegistrationFactory`](RegistrationFactory)
 container.Register(RegistrationFactory.Register<IFoo, Foo>());
 ```
 
-There are multiple [[lifestyles|Lifestyles]] available, make sure you choose the correct one for your need.
+There are multiple [lifestyles](Lifestyles) available, make sure you choose the correct one for your need.
 
 ## Resolving instances
 
