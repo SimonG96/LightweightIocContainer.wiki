@@ -12,3 +12,4 @@
   - [[Disposing Container|Simple-Usage-of-Lightweight-IOC-Container#Disposing-Container]]
 - Detailed documentation
   - [[Lifestyles|Lifestyles]]
+  - [`RegistrationFactory`](RegistrationFactory)
