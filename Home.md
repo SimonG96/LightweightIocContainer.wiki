@@ -13,6 +13,8 @@ Welcome to the Lightweight IOC Container wiki!
   - [Resolving instances](Simple-Usage-of-Lightweight-IOC-Container#Resolving-Instances)
   - [Disposing Container](Simple-Usage-of-Lightweight-IOC-Container#Disposing-Container)
 - [Advanced usage](Advanced-Usage-of-Lightweight-IOC-Container)
+  - [Bootstrapping container](Advanced-Usage-of-Lightweight-IOC-Container#Bootstrapping-container)
+  - [Register types with `IIocInstaller`s](Advanced-Usage-of-Lightweight-IOC-Container#Register-types-with-IIocInstallers)
 - Detailed documentation
   - [Lifestyles](Lifestyles)
   - [`RegistrationFactory`](RegistrationFactory)
