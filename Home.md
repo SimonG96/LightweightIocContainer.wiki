@@ -16,5 +16,6 @@ Welcome to the Lightweight IOC Container wiki!
   - [Bootstrapping container](Advanced-Usage-of-Lightweight-IOC-Container#Bootstrapping-container)
   - [Register types with `IIocInstaller`s](Advanced-Usage-of-Lightweight-IOC-Container#Register-types-with-IIocInstallers)
 - Detailed documentation
+  - [Abstract factories](Abstract-factories)
   - [Lifestyles](Lifestyles)
   - [`RegistrationFactory`](RegistrationFactory)

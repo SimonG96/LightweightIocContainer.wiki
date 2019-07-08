@@ -33,3 +33,18 @@ public class Installer : IIocInstaller
     }
 }
 ```
+
+## Use factories to resolve instances
+
+Instead of using the `Resolve<>()` method to resolve instances from the `IocContainer` and thus needing an `IocContainer`-object, it is recommended to use [abstract factories](Abstract-factories) to resolve instances.
+
+Example abstract factory:
+
+```c#
+public interface IFooFactory
+{
+    IFoo Create();
+}
+```
+
+These factories are only created as interfaces and will be implemented by the `LightweightIocContainer`.
