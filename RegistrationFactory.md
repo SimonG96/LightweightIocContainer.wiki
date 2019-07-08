@@ -2,7 +2,7 @@ The `RegistrationFactory` is a helper class to register interfaces and factories
 
 ## Registering classes
 
-The way classes are registered depends on their `Lifestyle`.
+The way classes are registered depends on their [`Lifestyle`](Lifestyles).
 
 ### Register `Transient` classes
 
