@@ -18,5 +18,6 @@ Welcome to the Lightweight IOC Container wiki!
   - [Use factories to resolve instances](Advanced-Usage-of-Lightweight-IOC-Container#Use-factories-to-resolve-instances)
 - Detailed documentation
   - [Abstract factories](Abstract-factories)
+  - [IIocInstaller](IIocInstaller)
   - [Lifestyles](Lifestyles)
   - [`RegistrationFactory`](RegistrationFactory)
