@@ -22,7 +22,7 @@ Type InterfaceType { get; }
 
 This is the default registration that is used to register a `Type` for the interface it implements. `TInterface` is the `Type` of the interface.
 
-In addition to the implemented properties from the `IRegistrationBase` the `IDefaultRegistration` adds the following properties and methods:
+In addition to the implemented properties from the [`IRegistrationBase`](IRegistrationBase) the `IDefaultRegistration` adds the following properties and methods:
 
 - The Type that implements the `IRegistrationBase.InterfaceType` that gets registered
   
@@ -49,5 +49,13 @@ In addition to the implemented properties from the `IRegistrationBase` the `IDef
   ```
 
 ## `IMultitonRegistration<TInterface>`
+
+The `IMultitonRegistration` is derived from the [`IDefaultRegistration`](IRegistrationBase#IDefaultRegistrationTInterface) and is used to register a `Type` that is of the [`Lifestyle.Multiton`](Lifestyles#lifestylemultiton).
+
+It adds only one property to the already overridden ones, the `Type` of the multiton scope:
+
+```c#
+Type Scope { get; }
+```
 
 ## `ITypedFactoryRegistration<TFactory>`
