@@ -17,6 +17,7 @@
 - Detailed documentation
   - [Abstract factories](Abstract-factories)
   - [`FromAssembly`](FromAssembly)
-  - [IIocInstaller](IIocInstaller)
+  - [`IIocInstaller`](IIocInstaller)
+  - [`IRegistrationBase`](IRegistrationBase)
   - [Lifestyles](Lifestyles)
   - [`RegistrationFactory`](RegistrationFactory)

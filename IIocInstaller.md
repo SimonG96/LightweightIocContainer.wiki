@@ -8,9 +8,9 @@ The base interface only consists of one method, the `Install()` method:
 void Install(IIocContainer container);
 ```
 
-The `Install()` method installs the given `IRegistrationBase`s in the given `IIocContainer`.
+The `Install()` method installs the given [`IRegistrationBase`s](IRegistrationBase) in the given `IIocContainer`.
 
-To create your own installer, you have to implement the `IIocInstaller` interface and the `Install()` method. Inside the `Install()` method you have to register the `IRegistrationBase`s with the given `IIocContainer`:
+To create your own installer, you have to implement the `IIocInstaller` interface and the `Install()` method. Inside the `Install()` method you have to register the [`IRegistrationBase`s](IRegistrationBase) with the given `IIocContainer`:
 
 ```c#
 container.Register(RegistrationFactory.Register<IFoo, Foo>());
