@@ -44,7 +44,7 @@ public AssemblyInstaller(Assembly assembly)
         if (!typeof(IIocInstaller).IsAssignableFrom(type))
             continue;
 
-        Installers.Add((IIovInstaller) Activator.CreateInstance(type));;
+        Installers.Add((IIocInstaller) Activator.CreateInstance(type));;
     }
 }
 ```
