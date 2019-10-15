@@ -8,12 +8,12 @@ The lifestyles are part of the enum `Lifestyle`.
 Using the `Transient`-Lifestyle, a new instance gets created every time an instance is resolved.  
 `Transient` instances are not tracked by the `IocContainer`, so once you don't need them anymore they can be claimed by the garbage collector without leaking memory.
 
-:information_source: This is the default `Lifestyle` that the [`RegistrationFactory`](RegistrationFactory) uses.
+:information_source: This is the default `Lifestyle` that the `IocContainer` uses.
 
 This is how you register a class as `Transient`:
 
 ```c#
-container.Register(RegistrationFactory.Register<IFoo, Foo>());
+container.Register<IFoo, Foo>());
 ```
 
 ## `Lifestyle.Singleton`
@@ -25,7 +25,7 @@ This is specifically useful if you have a service that needs to be accessed by m
 This is how you register a class as `Singleton`:
 
 ```c#
-container.Register(RegistrationFactory.Register<IFoo, Foo>(Lifestyle.Singleton));
+container.Register<IFoo, Foo>(Lifestyle.Singleton);
 ```
 
 ## `Lifestyle.Multiton`
@@ -43,5 +43,5 @@ They will also be released once the `IocContainer` is disposed.
 This is how you register a class as `Multiton`:
 
 ```c#
-container.Register(RegistrationFactory.Register<IFoo, Foo, TScope>());
+container.Register<IFoo, Foo, TScope>();
 ```

@@ -29,7 +29,7 @@ public class Installer : IIocInstaller
 {
     public void Install(IIocContainer container)
     {
-        container.Register(RegistrationFactory.Register<IFoo, Foo>());
+        container.Register<IFoo, Foo>();
     }
 }
 ```

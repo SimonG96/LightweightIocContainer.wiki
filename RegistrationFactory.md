@@ -1,5 +1,7 @@
 The `RegistrationFactory` is a helper class to register interfaces and factories in an [`IIocInstaller`](IIocInstaller) and create the needed [`IRegistrationBase`s](IRegistrationBase).
 
+> The `RegistrationFactory` is  private helper class. These methods will be used when you call `IIocContainer.Register<>()`.
+
 ## Registering classes
 
 The way classes are registered depends on their [`Lifestyle`](Lifestyles).

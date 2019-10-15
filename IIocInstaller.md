@@ -13,7 +13,7 @@ The `Install()` method installs the given [`IRegistrationBase`s](IRegistrationBa
 To create your own installer, you have to implement the `IIocInstaller` interface and the `Install()` method. Inside the `Install()` method you have to register the [`IRegistrationBase`s](IRegistrationBase) with the given `IIocContainer`:
 
 ```c#
-container.Register(RegistrationFactory.Register<IFoo, Foo>());
+container.Register<IFoo, Foo>();
 ```
 
 The following is an example `IIocInstaller`:
@@ -23,7 +23,7 @@ public class Installer : IIocInstaller
 {
     public void Install(IIocContainer container)
     {
-        container.Register(RegistrationFactory.Register<IFoo, Foo>());
+        container.Register<IFoo, Foo>();
     }
 }
 ```

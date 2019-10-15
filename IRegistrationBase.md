@@ -80,3 +80,13 @@ private void CreateFactory(IIocContainer container)
 ```
 
 This is done by writing the IL code for the `Create()` methods manually that call the `IocContainer.Resolve()` method, as well as the `ClearMultitonInstance` method that calls the `IocContainer.ClearMultitonInstances<>()` method.
+
+## `IUnitTestCallbackRegistration<TInterface>`
+
+The `IUnitTestCallbackRegistration` is a special `IRegistrationBase` that allows to set a `ResolveCallback<TInterface>` as a callback that is called on `IIocContainer.Resolve<T>`. This can be useful if you for whatever reason need some special handling for unit tests.
+
+The `ResolveCallback<TInterface>` looks like this:
+
+```c#
+public delegate TInterface ResolveCallback<out TInterface>(params object[] parameters);
+```
